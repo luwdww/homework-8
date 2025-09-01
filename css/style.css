@@ -1,0 +1,163 @@
+body {
+    padding: 20px;
+}
+
+.wrapper-one {
+    border: 1px solid black;
+    width: 1000px ;
+    margin: auto;
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.block-one {
+    border: 1px solid black ;
+    width: 150px;
+    height: 50px;
+    margin: 20px;
+    left: 0 ;
+    background-color: rgb(165, 165, 165);
+}
+
+.block-two {
+    border: 1px solid black ;
+    width: 150px;
+    height: 50px;
+    margin: 20px;
+    right: 0 ;
+    background-color: rgb(165, 165, 165);
+}
+
+.wrapper-two {
+    width: 1000px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;            
+    border: 1px solid black;
+    margin-bottom: 20px;
+}
+
+.blockleft {
+    border: 1px solid black ;
+    width: 150px;
+    height: 50px;
+    margin: 20px;
+    left: 0 ;
+    background-color: rgb(165, 165, 165);
+}
+
+.blockright {
+    display: flex;  
+    gap: 15px; 
+}
+
+.right {
+    display: flex;
+    border: 1px solid black ;
+    width: 150px;
+    height: 50px;
+    margin: 20px;
+    left: 0 ;
+    background-color: rgb(165, 165, 165);
+}
+
+.wrapper-three {
+    width: 1000px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;            
+    border: 1px solid black;
+    margin-bottom: 20px;
+}
+
+.blockleft-two {
+    display: flex;  
+    gap: 15px; 
+}
+
+.blockright-two {
+    display: flex;  
+    gap: 15px; 
+}
+
+.left-two {
+    display: flex;
+    border: 1px solid black ;
+    width: 150px;
+    height: 50px;
+    margin: 20px;
+    left: 0 ;
+    background-color: rgb(165, 165, 165);
+}
+
+.right-two {
+    display: flex;
+    border: 1px solid black ;
+    width: 150px;
+    height: 50px;
+    margin: 20px;
+    left: 0 ;
+    background-color: rgb(165, 165, 165);
+}
+
+.wrapper-four {
+    width: 1000px;
+    margin: auto;
+    display: flex;
+    justify-content: end ; 
+    align-items: center;            
+    border: 1px solid black;
+    margin-bottom: 20px;
+}
+
+.bigdiv {
+    border: 1px solid black ;
+    width: 150px;
+    height: 120px;
+    margin: 20px;
+    left: 0 ;
+    background-color: rgb(165, 165, 165);
+}
+
+.right-four {
+    display: flex;
+    border: 1px solid black ;
+    width: 150px;
+    height: 50px;
+    margin: 20px;
+    left: 0 ;
+    background-color: rgb(165, 165, 165);
+}
+
+.wrapper-five {
+    width: 1000px;
+    margin: auto;
+    display: flex;
+    justify-content:center ; 
+    align-items: center;            
+    border: 1px solid black;
+    margin-bottom: 20px;
+}
+
+.bigdiv-two {
+    border: 1px solid black ;
+    width: 150px;
+    height: 120px;
+    margin: 20px;
+    left: 0 ;
+    background-color: rgb(165, 165, 165);
+}
+
+.five {
+    display: flex;
+    border: 1px solid black ;
+    width: 150px;
+    height: 50px;
+    margin: 20px;
+    left: 0 ;
+    background-color: rgb(165, 165, 165);
+}
